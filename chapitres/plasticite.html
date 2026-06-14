@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Plasticité Cérébrale — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-plasticite" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>🔄 Plasticité Cérébrale</h1><p>Mémoire, apprentissage, modifications synaptiques et récupération après lésion.</p>
+    <button class="check-btn" data-chapter="plasticite" onclick="toggleComplete(this,'plasticite')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('plasticite','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('plasticite','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="definition-box"><div class="def-title">Plasticité synaptique</div>Capacité du cerveau à modifier la force et le nombre de ses connexions synaptiques en réponse à l'expérience, l'apprentissage ou une lésion. Le cerveau se remodèle tout au long de la vie.</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🧪 LTP — Potentialisation à Long Terme</div>
+  <div class="alert-box alert-tip"><span class="alert-icon">💡</span><div>La LTP (Long-Term Potentiation) est le mécanisme cellulaire de la mémorisation. Une stimulation répétée d'une synapse la renforce durablement → base biologique de l'apprentissage.</div></div>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-text">Stimulation répétée → libération importante de <strong>glutamate</strong></div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-text">Activation des récepteurs NMDA → entrée de Ca²⁺ → activation de kinases</div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-text">Augmentation du nombre de récepteurs AMPA en post-synaptique + renforcement de la synapse</div></div>
+    <div class="step-item"><div class="step-num">4</div><div class="step-text">Mémorisation durable : la synapse reste renforcée pendant des jours, semaines, années</div></div>
+  </div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🔄 Récupération après lésion</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Blausen_0103_BrainLobes.png/640px-Blausen_0103_BrainLobes.png" alt="Lobes cérébraux et leurs fonctions : frontal (moteur), pariétal (somatosensoriel), temporal (audition/mémoire), occipital (vision)" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Lobes cérébraux et leurs fonctions : frontal (moteur), pariétal (somatosensoriel), temporal (audition/mémoire), occipital (vision)</div></div>
+  <div class="key-point"><span class="key-icon">🔄</span><div class="key-text"><strong>Réorganisation corticale :</strong> après une lésion (AVC), les zones cérébrales voisines peuvent prendre en charge certaines fonctions perdues. La rééducation stimule cette réorganisation.</div></div>
+  <div class="key-point"><span class="key-icon">🌱</span><div class="key-text"><strong>Neurogenèse adulte :</strong> de nouveaux neurones sont produits dans l'hippocampe (mémoire) tout au long de la vie.</div></div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Plasticité et apprentissage moteur</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Des musiciens professionnels présentent une zone corticale dédiée aux doigts (aire somatosensorielle) plus grande que chez des non-musiciens, proportionnelle au nombre d'années de pratique.<br/>1. Que montre cette observation sur la plasticité cérébrale ?<br/>2. Quel mécanisme cellulaire sous-tend cette modification ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Cette observation montre que l'utilisation répétée d'une fonction (jeu d'instrument) modifie l'organisation corticale : la <strong>plasticité cérébrale</strong> est dépendante de l'expérience. Plus une aire est stimulée, plus elle s'élargit (cartes corticales dynamiques).<br/><br/>2. Le mécanisme est la <strong>LTP</strong> : la stimulation répétée des synapses concernées les renforce durablement. De nouvelles connexions synaptiques se forment entre les neurones de l'aire somatosensorielle et les zones motrices. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

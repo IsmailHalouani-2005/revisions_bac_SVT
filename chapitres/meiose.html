@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Méiose & Brassages Génétiques — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-meiose" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>🧬 Méiose & Brassages Génétiques</h1><p>Méiose I et II, brassage interchromosomique et intrachromosomique, sources de diversité génétique.</p>
+    <button class="check-btn" data-chapter="meiose" onclick="toggleComplete(this,'meiose')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('meiose','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('meiose','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="alert-box alert-tip"><span class="alert-icon">🧠</span><div><strong>Retenir :</strong> La méiose produit 4 cellules haploïdes (n) génétiquement DIFFÉRENTES. Elle est à l'origine de la diversité génétique des individus. La fécondation rétablit la diploïdie (2n).</div></div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🔄 Vue d'ensemble de la méiose</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Meiosis_Overview_new.svg/800px-Meiosis_Overview_new.svg.png" alt="Vue d'ensemble de la méiose : méiose I (réductionnelle) et méiose II (équationnelle), production de 4 cellules haploïdes" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Vue d'ensemble de la méiose : méiose I (réductionnelle) et méiose II (équationnelle), production de 4 cellules haploïdes</div></div>
+  <table class="data-table"><tr><th>Division</th><th>Type</th><th>Résultat</th></tr><tr><td>Méiose I</td><td>Réductionnelle : sépare les chromosomes homologues</td><td>2n → 2×n chromosomes (mais à 2 chromatides)</td></tr><tr><td>Méiose II</td><td>Équationnelle : sépare les chromatides sœurs (comme mitose)</td><td>2 cellules n → 4 cellules n (haploïdes)</td></tr></table>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🎲 Sources de brassage génétique</div>
+  <div class="definition-box"><div class="def-title">Brassage intrachromosomique (crossing-over)</div>Lors de la prophase I, les chromosomes homologues s'apparient (formation des bivalents). Des échanges de fragments entre chromatides non-sœurs (crossing-over / enjambements) créent des chromosomes recombinants avec de nouvelles combinaisons d'allèles.</div>
+  <div class="definition-box"><div class="def-title">Brassage interchromosomique</div>Lors de la métaphase I, les paires de chromosomes homologues s'orientent de façon aléatoire → chaque gamète reçoit une combinaison différente de chromosomes d'origine maternelle et paternelle. Pour 23 paires chez l'humain : 2²³ > 8 millions de combinaisons possibles !</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Chromosomal_Crossover.svg/640px-Chromosomal_Crossover.svg.png" alt="Crossing-over : échange de segments entre chromatides non-sœurs lors de la prophase I" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Crossing-over : échange de segments entre chromatides non-sœurs lors de la prophase I</div></div>
+  <div class="alert-box alert-warn"><span class="alert-icon">⚠️</span><div><strong>Gènes liés vs gènes indépendants :</strong> Des gènes situés sur le même chromosome (gènes liés) ne se brouillent QUE par crossing-over. Des gènes sur des chromosomes différents se brouillent aussi par orientation aléatoire. La fréquence de recombinaison = distance génétique.</div></div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Méiose et brassages — génotype AaBb</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Un individu de génotype AaBb (gènes sur chromosomes différents) produit des gamètes.<br/>1. Quels gamètes peut-il produire (en termes d'allèles) ?<br/>2. Combien de types différents ?<br/>3. Comment la méiose produit-elle cette diversité ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Les gamètes possibles : <strong>AB, Ab, aB, ab</strong><br/><br/>2. <strong>4 types</strong> de gamètes équiprobables (chacun à 25%)<br/><br/>3. Lors de la métaphase I, les paires de chromosomes homologues (A/a et B/b) s'orientent indépendamment. Les 4 combinaisons sont également probables (brassage interchromosomique). Des crossing-overs peuvent créer des recombinaisons supplémentaires si les gènes sont sur le même chromosome. ✅</div>
+  </div></div><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">2</div>
+  <div class="exercise-title">Arbre généalogique et méiose</div><span class="exercise-diff diff-hard">Difficile</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Deux individus parentaux de génotypes AABB × aabb (gènes indépendants) sont croisés.<br/>1. Donner les gamètes de chaque parent.<br/>2. Quel est le génotype de tous les enfants F1 ?<br/>3. En croisant deux individus F1 entre eux, quels phénotypes et dans quelles proportions attend-on en F2 ? (A et B dominants)</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Parent AABB → gamètes <strong>AB uniquement</strong>. Parent aabb → gamètes <strong>ab uniquement</strong>.<br/><br/>2. Tous les enfants F1 : <strong>AaBb</strong> (tous identiques)<br/><br/>3. Croisement AaBb × AaBb (carré de Punnett 4×4) :<br/>• A_B_ (A dominant + B dominant) : 9/16<br/>• A_bb (A dominant + b récessif) : 3/16<br/>• aaB_ (a récessif + B dominant) : 3/16<br/>• aabb (double récessif) : 1/16<br/>→ Ratio phénotypique : <strong>9 : 3 : 3 : 1</strong> ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

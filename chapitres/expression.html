@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Expression des Gènes — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-expression" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>🔤 Expression des Gènes</h1><p>Transcription (ADN → ARNm), traduction (ARNm → protéine), code génétique.</p>
+    <button class="check-btn" data-chapter="expression" onclick="toggleComplete(this,'expression')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('expression','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('expression','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="alert-box alert-tip"><span class="alert-icon">🧠</span><div><strong>Le dogme central de la biologie moléculaire :</strong> ADN → ARN → Protéine. L'information génétique "coule" dans ce sens. C'est universel chez tous les êtres vivants.</div></div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">📖 Étape 1 : La Transcription</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/MRNA.svg/800px-MRNA.svg.png" alt="Transcription : l'ARN polymérase lit le brin matrice de l'ADN et synthétise un ARNm complémentaire" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Transcription : l'ARN polymérase lit le brin matrice de l'ADN et synthétise un ARNm complémentaire</div></div>
+  <div class="formula-box bio"><span class="formula-label">Transcription</span><div class="formula-content">ADN → ARNm (dans le noyau)</div></div>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-text"><strong>Initiation</strong> : l'ARN polymérase se fixe sur le promoteur du gène (région spécifique en amont)</div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-text"><strong>Élongation</strong> : l'ARN polymérase lit le brin matrice (3'→5') et synthétise un ARNm complémentaire (5'→3')</div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-text"><strong>Terminaison</strong> : l'ARN polymérase rencontre un signal stop → libère l'ARNm pré-messager</div></div>
+    <div class="step-item"><div class="step-num">4</div><div class="step-text"><strong>Maturation</strong> : épissage (suppression des introns, conservation des exons) → ARNm mature exporté vers le cytoplasme</div></div>
+  </div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🏭 Étape 2 : La Traduction</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Protein_synthesis.svg/800px-Protein_synthesis.svg.png" alt="Traduction au niveau du ribosome : les codons de l'ARNm sont lus, les ARNt apportent les acides aminés correspondants" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Traduction au niveau du ribosome : les codons de l'ARNm sont lus, les ARNt apportent les acides aminés correspondants</div></div>
+  <div class="formula-box bio"><span class="formula-label">Traduction</span><div class="formula-content">ARNm + ribosomes + ARNt → protéine (dans le cytoplasme)</div></div>
+  <table class="data-table"><tr><th>Outil</th><th>Rôle</th></tr><tr><td>Ribosome</td><td>Lit l'ARNm, catalyse la formation des liaisons peptidiques</td></tr><tr><td>Codon (ARNm)</td><td>Triplet de nucléotides = 1 acide aminé (ou stop/start)</td></tr><tr><td>ARNt</td><td>Adaptateuranticodon qui apporte l'acide aminé correspondant</td></tr><tr><td>Codon AUG</td><td>Codon d'initiation (méthionine, toujours le premier)</td></tr><tr><td>Codons UAA, UAG, UGA</td><td>Codons stop (fin de traduction)</td></tr></table>
+  <div class="alert-box alert-info"><span class="alert-icon">ℹ️</span><div><strong>Code génétique :</strong> 64 codons (4³) pour 20 acides aminés → le code est dégénéré (redondant) : plusieurs codons peuvent coder le même acide aminé. Il est universel : le même code chez tous les êtres vivants.</div></div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Déchiffrage d'une séquence</div><span class="exercise-diff diff-easy">Facile</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Séquence d'ADN (brin codant) : 5'-ATG-GCC-CAA-TGA-3'<br/>1. Écrire la séquence de l'ARNm correspondant.<br/>2. Utiliser la table du code génétique pour trouver la séquence protéique. (AUG=Met, GCC=Ala, CAA=Gln, UGA=Stop)</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. <strong>ARNm</strong> : 5'-AUG-GCC-CAA-UGA-3' (même séquence que le brin codant, avec U à la place de T)<br/><br/>2. <strong>Protéine</strong> : AUG → Met (début) · GCC → Ala · CAA → Gln · UGA → Stop<br/>→ Séquence protéique : <strong>Met-Ala-Gln</strong> (3 acides aminés) ✅</div>
+  </div></div><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">2</div>
+  <div class="exercise-title">Impact d'une mutation</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Séquence normale : 5'-ATG-GCC-CAA-TGG-3'<br/>Séquence mutée : 5'-ATG-GCC-CAG-TGG-3'<br/>(CAA=Gln, CAG=Gln, TGG=Trp)<br/>1. Identifier le type de mutation (substitution, insertion, délétion).<br/>2. La protéine est-elle modifiée ? Pourquoi ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. <strong>Substitution</strong> : le 3ème nucléotide du codon 3 est changé (A→G). C'est une mutation ponctuelle.<br/><br/>2. La protéine <strong>n'est pas modifiée</strong> : CAA et CAG codent tous les deux pour la Glutamine (Gln). C'est une <strong>mutation silencieuse</strong> (synonyme) : la dégénérescence du code génétique protège ici la séquence protéique. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

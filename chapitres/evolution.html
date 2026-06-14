@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Évolution & Sélection Naturelle — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-evolution" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>🦎 Évolution & Sélection Naturelle</h1><p>Sélection naturelle, dérive génétique, spéciation et preuves de l'évolution.</p>
+    <button class="check-btn" data-chapter="evolution" onclick="toggleComplete(this,'evolution')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('evolution','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('evolution','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="definition-box"><div class="def-title">Sélection naturelle (Darwin)</div>Les individus présentant des caractères héréditaires qui leur confèrent un meilleur succès reproducteur dans leur environnement laissent plus de descendants. Sur des générations, les allèles favorables augmentent en fréquence dans la population.</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">📐 Les mécanismes de l'évolution</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Adaptive_Radiation.png/640px-Adaptive_Radiation.png" alt="Radiation adaptative : diversification à partir d'un ancêtre commun en occupant différentes niches écologiques" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Radiation adaptative : diversification à partir d'un ancêtre commun en occupant différentes niches écologiques</div></div>
+  <table class="data-table"><tr><th>Mécanisme</th><th>Description</th><th>Effet sur la diversité</th></tr><tr><td>Mutation</td><td>Source de variation génétique aléatoire</td><td>↑ Diversité (nouvelles variations)</td></tr><tr><td>Sélection naturelle</td><td>Favorise certains allèles selon l'environnement</td><td>Orientée, adaptative</td></tr><tr><td>Dérive génétique</td><td>Variation aléatoire des fréquences alléliques (petites pop.)</td><td>Non adaptative, peut fixer des allèles neutres</td></tr><tr><td>Migration (flux génique)</td><td>Échange d'allèles entre populations</td><td>↓ Différenciation entre populations</td></tr><tr><td>Spéciation</td><td>Apparition d'une nouvelle espèce (isolement reproducteur)</td><td>Diversité des espèces</td></tr></table>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🔍 Arguments en faveur de l'évolution</div>
+  <div class="key-point"><span class="key-icon">🦴</span><div class="key-text"><strong>Paléontologie :</strong> fossiles montrant des formes intermédiaires (ex: Archaeopteryx entre reptiles et oiseaux)</div></div>
+  <div class="key-point"><span class="key-icon">🧬</span><div class="key-text"><strong>Génomique comparative :</strong> similitudes de séquences ADN entre espèces phylogénétiquement proches (98,7% entre humain et chimpanzé)</div></div>
+  <div class="key-point"><span class="key-icon">🦴</span><div class="key-text"><strong>Homologies anatomiques :</strong> organes de structure commune mais de fonctions différentes (membres antérieurs des vertébrés : bras humain, aile de chauve-souris, nageoire de baleine)</div></div>
+  <div class="key-point"><span class="key-icon">🏝️</span><div class="key-text"><strong>Biogéographie :</strong> espèces proches dans des régions géographiquement voisines (pinsons de Darwin aux Galápagos)</div></div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Résistance aux antibiotiques — sélection naturelle</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Dans une population bactérienne, quelques individus portent par hasard une mutation leur conférant une résistance à l'antibiotique X. Après traitement antibiotique :<br/>1. Expliquer pourquoi les bactéries résistantes survivent et se multiplient.<br/>2. Quel mécanisme évolutif est illustré ?<br/>3. Pourquoi ne faut-il pas arrêter un traitement antibiotique trop tôt ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Les bactéries sensibles sont tuées par l'antibiotique. Les bactéries résistantes (qui ont la mutation préexistante) survivent car leur protéine cible est modifiée → elles seules se reproduisent → en quelques générations, toute la population est résistante (sélection du caractère résistance).<br/><br/>2. C'est la <strong>sélection naturelle</strong> : un facteur environnemental (antibiotique) sélectionne les individus les mieux adaptés. La résistance était une variation héréditaire préexistante.<br/><br/>3. En arrêtant trop tôt, on a éliminé les bactéries sensibles mais laissé quelques bactéries résistantes survivantes → elles se multiplient et deviennent dominantes → résistance sélectionnée. Il faut terminer le traitement pour éliminer toutes les bactéries, même résistantes. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

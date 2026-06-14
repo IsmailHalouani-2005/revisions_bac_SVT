@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chronologie des Roches — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-chronologie" class="geo-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>⏳ Chronologie des Roches</h1><p>Chronologie relative (superposition, recoupement, inclusion) et chronologie absolue (radioactivité).</p>
+    <button class="check-btn" data-chapter="chronologie" onclick="toggleComplete(this,'chronologie')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('chronologie','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('chronologie','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active geo" data-panel="cours"><div class="cours-layout">
+<div class="alert-box alert-info"><span class="alert-icon">ℹ️</span><div><strong>Principe fondamental :</strong> La géologie permet de dater les événements géologiques en utilisant deux méthodes complémentaires : la chronologie relative (ordre des événements) et la chronologie absolue (âge en années).</div></div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--geo)">📚 Chronologie relative — les 4 principes</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Relative_ages_of_Precambrian_rocks_in_Ontario.jpg/640px-Relative_ages_of_Precambrian_rocks_in_Ontario.jpg" alt="Couches géologiques illustrant les principes de stratigraphie : superposition et recoupement" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Couches géologiques illustrant les principes de stratigraphie : superposition et recoupement</div></div>
+  <table class="data-table"><tr><th>Principe</th><th>Énoncé</th><th>Application</th></tr><tr><td>Superposition</td><td>Une couche est plus récente que celle qu'elle repose</td><td>La couche du dessus est + récente</td></tr><tr><td>Continuité</td><td>Une couche a le même âge sur toute son étendue</td><td>Corrélation entre deux coupes éloignées</td></tr><tr><td>Recoupement</td><td>Ce qui est recoupé est plus ancien que ce qui recoupe</td><td>Un filon recoupant une couche est + récent</td></tr><tr><td>Inclusion</td><td>Les fragments inclus sont + anciens que la roche qui les contient</td><td>Blocs d'une roche dans une autre</td></tr></table>
+  <div class="alert-box alert-warn"><span class="alert-icon">⚠️</span><div><strong>Identité paléontologique :</strong> Deux roches contenant les mêmes fossiles de stratigraphie (fossiles caractéristiques d'une période géologique) ont le même âge. Utilisé pour corréler des coupes éloignées.</div></div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--geo)">☢️ Chronologie absolue — datation radioactive</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Radioactive_decay.svg/640px-Radioactive_decay.svg.png" alt="Décroissance radioactive : la proportion de l'isotope père diminue exponentiellement avec le temps" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Décroissance radioactive : la proportion de l'isotope père diminue exponentiellement avec le temps</div></div>
+  <div class="formula-box geo"><span class="formula-label">Loi de décroissance radioactive</span><div class="formula-content">N(t) = N₀ × (1/2)^(t/T½)</div></div>
+  <table class="data-table"><tr><th>Chronomètre</th><th>T½</th><th>Usage</th></tr><tr><td>K/Ar (Potassium/Argon)</td><td>1,25 milliards d'ans</td><td>Roches magmatiques > 100 000 ans</td></tr><tr><td>Rb/Sr (Rubidium/Strontium)</td><td>47 milliards d'ans</td><td>Très anciennes roches (Précambrien)</td></tr><tr><td>C14 (Carbone 14)</td><td>5 730 ans</td><td>Matière organique < 50 000 ans</td></tr></table>
+  <div class="definition-box"><div class="def-title">Système fermé</div>Pour que la datation soit valable, la roche doit avoir été un système fermé depuis sa formation : aucun échange de l'isotope père ou fils avec l'extérieur. Si la roche a été métamorphisée (chauffée), les isotopes fils (Ar gazeux) s'échappent → le chronomètre se "remet à zéro".</div>
+</div></div></div>
+  <div class="tab-panel geo" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Datation d'une roche par K/Ar</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Une roche volcanique contient 75% de ⁴⁰K (potassium père) et 25% de ⁴⁰Ar (argon fils). T½(K/Ar) = 1,25 milliards d'années.<br/>1. Que représente le rapport ⁴⁰Ar/⁴⁰K par rapport à l'âge de la roche ?<br/>2. Sachant qu'initialement il n'y avait que du ⁴⁰K, calculer l'âge de la roche.<br/>(Utiliser : après 1 T½, 50% de père restant ; après 2 T½, 25% restant)</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Au cours du temps, le ⁴⁰K se désintègre en ⁴⁰Ar. Le rapport ⁴⁰Ar/⁴⁰K augmente avec le temps → il permet de calculer le temps écoulé depuis la formation de la roche (quand l'Ar = 0).<br/><br/>2. Si 75% de K reste et 25% d'Ar s'est formé, alors 1/4 du K initial s'est désintégré. Or après 1 T½ → 50% restant, donc il s'est écoulé moins d'une demi-vie.<br/>Plus précisément : N/N₀ = (1/2)^(t/T½) → 0,75 = (1/2)^(t/1,25) → t ≈ <strong>0,52 milliard d'années</strong> ✅</div>
+  </div></div><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">2</div>
+  <div class="exercise-title">Reconstitution d'une coupe géologique</div><span class="exercise-diff diff-easy">Facile</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Dans une coupe géologique, on observe de bas en haut : calcaires (C1), grès (G), calcaires (C2). Un filon de granite (F) traverse C1 et G mais s'arrête dans C2.<br/>1. Classer C1, G, C2 et F du plus ancien au plus récent.<br/>2. Quel principe permet d'établir la relation entre F et C2 ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Du plus ancien au plus récent : <strong>C1 → G → F → C2</strong><br/><br/>2. C'est le principe de <strong>recoupement</strong> : le filon F recoupe C1 et G → F est plus récent que C1 et G. Mais F ne recoupe pas C2 → C2 est plus récent que F (C2 s'est déposé après la mise en place du filon). ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

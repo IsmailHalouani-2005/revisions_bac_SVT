@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Biodiversité & Écosystèmes — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-biodiversite" class="geo-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>🌿 Biodiversité & Écosystèmes</h1><p>Niveaux de biodiversité, réseaux trophiques, services écosystémiques et conservation.</p>
+    <button class="check-btn" data-chapter="biodiversite" onclick="toggleComplete(this,'biodiversite')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('biodiversite','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('biodiversite','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active geo" data-panel="cours"><div class="cours-layout">
+<div class="definition-box"><div class="def-title">Biodiversité</div>Variabilité des organismes vivants de toute origine. Elle se décline en 3 niveaux : diversité des écosystèmes, des espèces et des gènes (intra-espèce).</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--geo)">🌿 Les 3 niveaux de biodiversité</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Biodiversity.jpg/640px-Biodiversity.jpg" alt="Exemples de biodiversité : forêt tropicale, récif corallien, prairie - représentant différents niveaux" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Exemples de biodiversité : forêt tropicale, récif corallien, prairie - représentant différents niveaux</div></div>
+  <table class="data-table"><tr><th>Niveau</th><th>Définition</th><th>Exemple</th></tr><tr><td>Diversité des écosystèmes</td><td>Variété des milieux et des interactions</td><td>Forêts, prairies, récifs, zones humides</td></tr><tr><td>Diversité spécifique</td><td>Nombre et abondance des espèces</td><td>8,7 millions d'espèces estimées sur Terre</td></tr><tr><td>Diversité génétique</td><td>Variabilité des allèles au sein d'une espèce</td><td>Races de chiens, variants humains</td></tr></table>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--geo)">🔗 Les réseaux trophiques</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chesapeake_aquatic_food_web.jpg/640px-Chesapeake_aquatic_food_web.jpg" alt="Exemple de réseau trophique aquatique : interactions entre producteurs, consommateurs et décomposeurs" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Exemple de réseau trophique aquatique : interactions entre producteurs, consommateurs et décomposeurs</div></div>
+  <table class="data-table"><tr><th>Niveau trophique</th><th>Rôle</th><th>Exemples</th></tr><tr><td>Producteurs (N1)</td><td>Photosynthèse : convertissent énergie solaire en matière organique</td><td>Plantes, algues, phytoplancton</td></tr><tr><td>Consommateurs primaires (N2)</td><td>Herbivores : mangent les producteurs</td><td>Lapins, vaches, chenilles, zooplancton</td></tr><tr><td>Consommateurs secondaires (N3)</td><td>Carnivores de premier ordre</td><td>Renards, petits poissons, araignées</td></tr><tr><td>Consommateurs tertiaires (N4)</td><td>Grands prédateurs</td><td>Aigles, requins, loups</td></tr><tr><td>Décomposeurs</td><td>Dégradent la matière morte → nutriments minéraux</td><td>Champignons, bactéries</td></tr></table>
+  <div class="alert-box alert-warn"><span class="alert-icon">⚠️</span><div><strong>Transfert d'énergie :</strong> Seulement ~10% de l'énergie d'un niveau trophique est transféré au niveau supérieur (les 90% sont perdus par respiration, chaleur, déchets). C'est pourquoi les chaînes alimentaires ont rarement plus de 4–5 maillons.</div></div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--geo)">⚠️ Érosion de la biodiversité</div>
+  <div class="key-point"><span class="key-icon">🏭</span><div class="key-text"><strong>Destruction des habitats :</strong> déforestation, urbanisation, agriculture intensive → cause principale d'extinction</div></div>
+  <div class="key-point"><span class="key-icon">🌡️</span><div class="key-text"><strong>Changement climatique :</strong> déplacement des aires de répartition, désynchronisation des saisons</div></div>
+  <div class="key-point"><span class="key-icon">🐟</span><div class="key-text"><strong>Surexploitation :</strong> pêche excessive, chasse, prélèvements</div></div>
+  <div class="key-point"><span class="key-icon">🦊</span><div class="key-text"><strong>Espèces invasives :</strong> compétition avec les espèces indigènes</div></div>
+  <div class="key-point"><span class="key-icon">☠️</span><div class="key-text"><strong>Pollution :</strong> pesticides, plastiques, métaux lourds, eutrophisation</div></div>
+</div></div></div>
+  <div class="tab-panel geo" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Analyse d'un réseau trophique</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Dans un écosystème forestier, on a : herbes → lapins → renards ; herbes → souris → chouettes ; renards → chouettes.<br/>1. Combien de chaînes alimentaires peut-on identifier ?<br/>2. Que se passe-t-il si on élimine les renards de cet écosystème ?<br/>3. Quel est l'intérêt des réseaux trophiques par rapport aux simples chaînes alimentaires ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Trois chaînes alimentaires :<br/>① herbes → lapins → renards<br/>② herbes → souris → chouettes<br/>③ herbes → souris → renards → (chouettes mangent renards ??) — en réalité : renards → chouettes (prédation réciproque ou compétition)<br/><br/>2. Sans renards :<br/>• Les lapins ne sont plus régulés → population de lapins explose → surpâturage des herbes → dégradation de l'écosystème<br/>• Les chouettes perdent une source de nourriture → leur population peut diminuer → souris abondent → ...<br/>(effet cascadant = <strong>cascade trophique</strong>)<br/><br/>3. Les réseaux trophiques montrent la <strong>complexité des interactions</strong> : plusieurs prédateurs peuvent réguler la même proie (redondance fonctionnelle) ce qui confère une plus grande stabilité à l'écosystème qu'une simple chaîne linéaire. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

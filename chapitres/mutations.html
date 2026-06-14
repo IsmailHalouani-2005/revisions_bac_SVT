@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mutations & Cancer — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-mutations" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>⚠️ Mutations & Cancer</h1><p>Types de mutations, conséquences phénotypiques, oncogènes et suppression tumorale.</p>
+    <button class="check-btn" data-chapter="mutations" onclick="toggleComplete(this,'mutations')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('mutations','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('mutations','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="definition-box"><div class="def-title">Mutation</div>Modification permanente et héréditaire de la séquence nucléotidique de l'ADN. Peut être spontanée (erreur de réplication) ou induite (rayonnements UV, agents chimiques mutagènes).</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🔬 Types de mutations</div>
+  <table class="data-table"><tr><th>Type</th><th>Description</th><th>Conséquence</th></tr><tr><td>Substitution</td><td>Remplacement d'un nucléotide par un autre</td><td>Silencieuse (code dégénéré) ou changement d'AA</td></tr><tr><td>Insertion</td><td>Ajout d'un ou plusieurs nucléotides</td><td>Décalage du cadre de lecture (frameshift) → protéine tronquée</td></tr><tr><td>Délétion</td><td>Suppression d'un ou plusieurs nucléotides</td><td>Décalage du cadre de lecture → protéine anormale</td></tr><tr><td>Amplification</td><td>Copie en multiple d'un gène</td><td>Surexpression de la protéine</td></tr></table>
+  <div class="alert-box alert-warn"><span class="alert-icon">⚠️</span><div><strong>Mutations germinales vs somatiques :</strong> Une mutation dans une cellule germinale (gamète) est héréditaire et transmise à la descendance. Une mutation somatique (dans une cellule du corps) n'est pas héréditaire mais peut provoquer un cancer.</div></div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🦠 Du gène au cancer</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Cancer_requires_multiple_mutations_-_English.svg/640px-Cancer_requires_multiple_mutations_-_English.svg.png" alt="Accumulation de mutations menant au cancer : plusieurs mutations successives nécessaires" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Accumulation de mutations menant au cancer : plusieurs mutations successives nécessaires</div></div>
+  <table class="data-table"><tr><th>Gène</th><th>Rôle normal</th><th>Conséquence de la mutation</th></tr><tr><td>Proto-oncogène</td><td>Stimule la division cellulaire (gaz)</td><td>Mutation → oncogène : division incontrôlée</td></tr><tr><td>Gène suppresseur de tumeur</td><td>Freine la division (frein)</td><td>Mutation → perte du frein → division excessive</td></tr><tr><td>Gène de réparation de l'ADN</td><td>Corrige les erreurs de réplication</td><td>Mutation → accumulation d'erreurs non réparées</td></tr></table>
+  <div class="definition-box"><div class="def-title">Cancérogenèse</div>Un cancer nécessite l'accumulation de plusieurs mutations (souvent 5–10) dans une même cellule. C'est pourquoi le cancer est une maladie de l'âge et que certains facteurs (tabac, UV, virus...) augmentent le risque en accélérant les mutations.</div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Mélanome et mutations BRAF</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Le mélanome est un cancer de la peau fréquemment associé à une mutation du gène BRAF (proto-oncogène). La protéine BRAF mutée est constitutivement active (toujours activée).<br/>1. Qu'est-ce qu'un proto-oncogène ?<br/>2. Comment la mutation de BRAF conduit-elle au cancer ?<br/>3. Pourquoi les UV (soleil) augmentent-ils le risque de mélanome ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Un <strong>proto-oncogène</strong> est un gène normal qui code pour une protéine stimulant la prolifération cellulaire de manière contrôlée (facteur de croissance, récepteur, protéine de signalisation).<br/><br/>2. La mutation transforme BRAF en <strong>oncogène</strong> : la protéine BRAF mutée envoie en permanence un signal de prolifération, même sans stimulus externe → les mélanocytes se divisent de façon incontrôlée → tumeur maligne.<br/><br/>3. Les UV induisent des <strong>dimères de thymine</strong> dans l'ADN des mélanocytes. Si ces lésions ne sont pas réparées correctement, elles deviennent des mutations. Une exposition répétée augmente la probabilité d'une mutation dans BRAF ou d'autres gènes clés. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

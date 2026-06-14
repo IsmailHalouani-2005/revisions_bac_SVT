@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mitose & Stabilité Génétique — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-mitose" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>🔬 Mitose & Stabilité Génétique</h1><p>Cycle cellulaire, phases de la mitose, réplication de l'ADN, conservation du génome.</p>
+    <button class="check-btn" data-chapter="mitose" onclick="toggleComplete(this,'mitose')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('mitose','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('mitose','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="alert-box alert-tip"><span class="alert-icon">🧠</span><div><strong>Retenir :</strong> La mitose produit 2 cellules filles génétiquement IDENTIQUES à la cellule mère. C'est la division de croissance et de régénération. À ne pas confondre avec la méiose (qui produit des gamètes diversifiés).</div></div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">⏱️ Le cycle cellulaire</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Animal_cell_cycle-en.svg/640px-Animal_cell_cycle-en.svg.png" alt="Cycle cellulaire : interphase (G1, S, G2) et mitose (M)" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Cycle cellulaire : interphase (G1, S, G2) et mitose (M)</div></div>
+  <table class="data-table"><tr><th>Phase</th><th>Durée</th><th>Événements clés</th></tr><tr><td>G1 (croissance)</td><td>Heures à jours</td><td>Synthèse de protéines, croissance cellulaire</td></tr><tr><td>S (synthèse)</td><td>8–10 h</td><td>Réplication de l'ADN : 2n → 4n (ADN doublé)</td></tr><tr><td>G2 (préparation)</td><td>4–6 h</td><td>Vérification de la réplication, assemblage du fuseau</td></tr><tr><td>M (mitose)</td><td>1–2 h</td><td>Division nucléaire + cytocinèse (division cytoplasmique)</td></tr></table>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🔬 Les phases de la mitose (PAMTA)</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Animal_cell_mitosis.svg/640px-Animal_cell_mitosis.svg.png" alt="Phases de la mitose : prophase, métaphase, anaphase, télophase" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Phases de la mitose : prophase, métaphase, anaphase, télophase</div></div>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">P</div><div class="step-text"><strong>Prophase</strong> : condensation des chromosomes (visibles), disparition de l'enveloppe nucléaire, formation du fuseau mitotique</div></div>
+    <div class="step-item"><div class="step-num">A</div><div class="step-text"><strong>Métaphase</strong> : les chromosomes s'alignent sur la plaque équatoriale (plan médian de la cellule) — phase la plus facile à observer</div></div>
+    <div class="step-item"><div class="step-num">M</div><div class="step-text"><strong>Anaphase</strong> : séparation des chromatides sœurs → migration vers les pôles opposés (chaque pôle reçoit un jeu complet)</div></div>
+    <div class="step-item"><div class="step-num">T</div><div class="step-text"><strong>Télophase</strong> : reformation des enveloppes nucléaires, décondensation des chromosomes → 2 noyaux identiques</div></div>
+    <div class="step-item"><div class="step-num">C</div><div class="step-text"><strong>Cytocinèse</strong> : division du cytoplasme → 2 cellules filles identiques à la cellule mère</div></div>
+  </div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🧬 Réplication de l'ADN</div>
+  <div class="formula-box bio"><span class="formula-label">Bilan réplication</span><div class="formula-content">1 molécule d'ADN → 2 molécules identiques (semi-conservatrice)</div></div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/DNA_replication_split.svg/640px-DNA_replication_split.svg.png" alt="Réplication semi-conservative : chaque brin sert de matrice pour un nouveau brin complémentaire" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Réplication semi-conservative : chaque brin sert de matrice pour un nouveau brin complémentaire</div></div>
+  <div class="definition-box"><div class="def-title">Réplication semi-conservative</div>Chaque molécule fille contient un brin parental (conservé) et un brin néo-synthétisé. L'ADN polymérase synthétise le nouveau brin en lisant la matrice de 3' vers 5' et en ajoutant des nucléotides complémentaires.</div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Identification des phases de la mitose</div><span class="exercise-diff diff-easy">Facile</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Sur une préparation microscopique, on observe :<br/>• Cellule A : chromosomes condensés alignés au centre<br/>• Cellule B : chromosomes condensés en cours de séparation vers les pôles<br/>• Cellule C : chromosomes condensés visibles, enveloppe nucléaire absente<br/>Identifier la phase de chaque cellule et justifier.</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box"><strong>Cellule A : Métaphase</strong> — les chromosomes condensés s'alignent sur la plaque équatoriale (plan médian).<br/><br/><strong>Cellule B : Anaphase</strong> — séparation des chromatides sœurs et migration vers les pôles (on voit des chromosomes en V se séparant).<br/><br/><strong>Cellule C : Prophase</strong> — les chromosomes sont condensés (visibles) mais l'enveloppe nucléaire a disparu. C'est le début de la mitose. ✅</div>
+  </div></div><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">2</div>
+  <div class="exercise-title">Quantité d'ADN au cours du cycle</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">En unité arbitraire, une cellule G1 a une quantité d'ADN = 2. Donner la quantité d'ADN aux phases suivantes : phase S (fin), G2, métaphase, anaphase, après cytocinèse.</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box"><strong>Fin phase S :</strong> 4 (réplication terminée → ADN doublé)<br/><strong>G2 :</strong> 4 (pas de modification)<br/><strong>Métaphase :</strong> 4 (chromosomes alignés, pas encore séparés)<br/><strong>Anaphase :</strong> 4 (les chromatides se séparent mais restent dans la même cellule momentanément → total = 4)<br/><strong>Après cytocinèse :</strong> 2 par cellule (chaque cellule fille reçoit la moitié) ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BAC SVT — Révisions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="preload" href="css/style.css" as="style"/>
+  <link rel="dns-prefetch" href="https://upload.wikimedia.org"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="nav-logo" href="index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <!-- BIO -->
+    <a class="nav-pill" data-id="contraction" href="chapitres/contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="chapitres/reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="chapitres/neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="chapitres/immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="chapitres/plasticite.html">🔄 Plasticité cérébrale</a>
+    <a class="nav-pill" data-id="mitose" href="chapitres/mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="chapitres/meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="chapitres/expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="chapitres/mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="chapitres/evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="chapitres/genealogie.html">👪 Généalogie</a>
+    <!-- GEO -->
+    <a class="nav-pill" data-id="chronologie" href="chapitres/chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="chapitres/tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="chapitres/climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="chapitres/biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Changer le thème">🌙</button>
+</nav>
+
+<!-- FILTER BAR -->
+<div class="filter-bar" id="filterBar" style="display:none">
+  <div class="search-wrap">
+    <span class="search-icon">🔍</span>
+    <input class="search-input" type="text" placeholder="Rechercher..." oninput="setSearch(this.value)"/>
+  </div>
+  <div class="filter-group">
+    <button class="filter-btn f-all active" onclick="setFilter('matiere','all',this)">Tous</button>
+    <button class="filter-btn f-bio" onclick="setFilter('matiere','bio',this)">🧬 Biologie</button>
+    <button class="filter-btn f-geo" onclick="setFilter('matiere','geo',this)">🌍 Géologie</button>
+  </div>
+  <div class="filter-sep"></div>
+  <button class="filter-btn f-hot" onclick="setFilter('hot',null,this)">🔥 Très fréquent</button>
+  <div class="filter-sep"></div>
+  <select class="sort-select" onchange="setSort(this.value)">
+    <option value="default">Ordre par défaut</option>
+    <option value="hot">🔥 Par importance BAC</option>
+    <option value="alpha">🔤 Alphabétique</option>
+  </select>
+  <span class="filter-count" id="filter-count">15 chapitres</span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <svg class="hero-dna" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <radialGradient id="grd" cx="50%" cy="0%" r="80%">
+        <stop offset="0%" stop-color="#22c55e" stop-opacity=".8"/>
+        <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <!-- DNA double helix decorative -->
+    <g stroke="#22c55e" stroke-width="1.5" fill="none" opacity=".5">
+      <path d="M100,50 C200,100 300,0 400,50 C500,100 600,0 700,50 C800,100 900,0 1000,50 C1100,100 1200,0 1300,50"/>
+      <path d="M100,350 C200,300 300,400 400,350 C500,300 600,400 700,350 C800,300 900,400 1000,350 C1100,300 1200,400 1300,350"/>
+      <line x1="175" y1="75" x2="175" y2="325" stroke-opacity=".3"/>
+      <line x1="350" y1="25" x2="350" y2="375" stroke-opacity=".3"/>
+      <line x1="525" y1="75" x2="525" y2="325" stroke-opacity=".3"/>
+      <line x1="700" y1="25" x2="700" y2="375" stroke-opacity=".3"/>
+      <line x1="875" y1="75" x2="875" y2="325" stroke-opacity=".3"/>
+      <line x1="1050" y1="25" x2="1050" y2="375" stroke-opacity=".3"/>
+    </g>
+    <circle cx="600" cy="200" r="280" fill="url(#grd)" opacity=".15"/>
+  </svg>
+
+  <div class="hero-badge">🎯 Révisions BAC — Terminale SVT</div>
+  <h1>Sciences de la Vie<br/>et de la Terre</h1>
+  <p>Tous les chapitres du programme, cours complets, schémas et exercices type BAC. Mémorise. Comprends. Réussis.</p>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="num">15</div><div class="lbl">Chapitres</div></div>
+    <div class="hero-stat"><div class="num stat-progress">0%</div><div class="lbl">Maîtrisés</div></div>
+    <div class="hero-stat"><div class="num">🌱</div><div class="lbl">Bonne chance</div></div>
+  </div>
+</section>
+
+<!-- ===== BIOLOGIE ===== -->
+<div class="section-header" id="section-bio">
+  <span class="section-badge badge-bio">🧬 BIOLOGIE</span>
+  <span class="section-title">Corps humain, Génétique & Évolution</span>
+  <span class="section-sub">11 chapitres</span>
+</div>
+
+<div class="chapters-grid" id="grid-bio">
+
+  <a class="chapter-card bio" data-id="contraction" href="chapitres/contraction.html">
+    <div class="card-icon">💪</div>
+    <div class="card-num">BIOLOGIE • 01</div>
+    <div class="card-title">Contraction Musculaire</div>
+    <div class="card-desc">Sarcomère, actine/myosine, modèle du glissement, ATP. Du muscle à la molécule.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Schéma</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="reflexe" href="chapitres/reflexe.html">
+    <div class="card-icon">⚡</div>
+    <div class="card-num">BIOLOGIE • 02</div>
+    <div class="card-title">Réflexe Myotatique & Communication Nerveuse</div>
+    <div class="card-desc">Arc réflexe, potentiel d'action, synapse. Le message nerveux de A à Z.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Schéma</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="neurones" href="chapitres/neurones.html">
+    <div class="card-icon">🧠</div>
+    <div class="card-num">BIOLOGIE • 03</div>
+    <div class="card-title">Neurones, Synapses & Drogues</div>
+    <div class="card-desc">Structure d'un neurone, transmission synaptique, neurotransmetteurs, mécanisme des drogues.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Molécules</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="immunologie" href="chapitres/immunologie.html">
+    <div class="card-icon">🛡️</div>
+    <div class="card-num">BIOLOGIE • 04</div>
+    <div class="card-title">Immunologie</div>
+    <div class="card-desc">Immunité innée et adaptative, lymphocytes B et T, anticorps, vaccins, SIDA.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Schéma</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="plasticite" href="chapitres/plasticite.html">
+    <div class="card-icon">🔄</div>
+    <div class="card-num">BIOLOGIE • 05</div>
+    <div class="card-title">Plasticité Cérébrale</div>
+    <div class="card-desc">Mémoire, apprentissage, modifications synaptiques, récupération post-lésion.</div>
+    <div class="card-tags"><span class="tag">Fréquent BAC</span><span class="tag">Expériences</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="mitose" href="chapitres/mitose.html">
+    <div class="card-icon">🔬</div>
+    <div class="card-num">BIOLOGIE • 06</div>
+    <div class="card-title">Mitose & Stabilité Génétique</div>
+    <div class="card-desc">Cycle cellulaire, phases de la mitose, réplication de l'ADN, conservation du génome.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Schéma</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="meiose" href="chapitres/meiose.html">
+    <div class="card-icon">🧬</div>
+    <div class="card-num">BIOLOGIE • 07</div>
+    <div class="card-title">Méiose & Brassages Génétiques</div>
+    <div class="card-desc">Méiose I et II, brassage interchromosomique et intrachromosomique, diversité génétique.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Schéma</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="expression" href="chapitres/expression.html">
+    <div class="card-icon">🔤</div>
+    <div class="card-num">BIOLOGIE • 08</div>
+    <div class="card-title">Expression des Gènes</div>
+    <div class="card-desc">Transcription (ADN → ARNm), traduction (ARNm → protéine), code génétique.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Mécanisme</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="mutations" href="chapitres/mutations.html">
+    <div class="card-icon">⚠️</div>
+    <div class="card-num">BIOLOGIE • 09</div>
+    <div class="card-title">Mutations & Cancer</div>
+    <div class="card-desc">Types de mutations, conséquences phénotypiques, oncogènes, tumeurs bénignes/malignes.</div>
+    <div class="card-tags"><span class="tag">Fréquent BAC</span><span class="tag">Santé</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="evolution" href="chapitres/evolution.html">
+    <div class="card-icon">🦎</div>
+    <div class="card-num">BIOLOGIE • 10</div>
+    <div class="card-title">Évolution & Sélection Naturelle</div>
+    <div class="card-desc">Sélection naturelle, dérive génétique, spéciation, arguments en faveur de l'évolution.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Darwin</span></div>
+  </a>
+
+  <a class="chapter-card bio" data-id="genealogie" href="chapitres/genealogie.html">
+    <div class="card-icon">👪</div>
+    <div class="card-num">BIOLOGIE • 11</div>
+    <div class="card-title">Génétique & Généalogie</div>
+    <div class="card-desc">Arbres généalogiques, transmission des allèles, dominance/récessivité, maladies héréditaires.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Calcul</span></div>
+  </a>
+
+</div>
+
+<!-- ===== GÉOLOGIE ===== -->
+<div class="section-header" id="section-geo">
+  <span class="section-badge badge-geo">🌍 GÉOLOGIE & ENVIRONNEMENT</span>
+  <span class="section-title">Temps, Planète & Biodiversité</span>
+  <span class="section-sub">4 chapitres</span>
+</div>
+
+<div class="chapters-grid" id="grid-geo">
+
+  <a class="chapter-card geo" data-id="chronologie" href="chapitres/chronologie.html">
+    <div class="card-icon">⏳</div>
+    <div class="card-num">GÉOLOGIE • 01</div>
+    <div class="card-title">Chronologie des Roches</div>
+    <div class="card-desc">Chronologie relative (superposition, recoupement), chronologie absolue (radioactivité).</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Graphe</span></div>
+  </a>
+
+  <a class="chapter-card geo" data-id="tectonique" href="chapitres/tectonique.html">
+    <div class="card-icon">🌍</div>
+    <div class="card-num">GÉOLOGIE • 02</div>
+    <div class="card-title">Tectonique des Plaques</div>
+    <div class="card-desc">Plaques lithosphériques, dorsales, subduction, rifts. Comment les continents bougent.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Schéma</span></div>
+  </a>
+
+  <a class="chapter-card geo" data-id="climat" href="chapitres/climat.html">
+    <div class="card-icon">🌡️</div>
+    <div class="card-num">GÉOLOGIE • 03</div>
+    <div class="card-title">Climat & Effet de Serre</div>
+    <div class="card-desc">Bilan radiatif, GES, cycles du carbone, réchauffement climatique, ¹⁸O comme marqueur.</div>
+    <div class="card-tags"><span class="tag hot">🔥 Très fréquent BAC</span><span class="tag">Données</span></div>
+  </a>
+
+  <a class="chapter-card geo" data-id="biodiversite" href="chapitres/biodiversite.html">
+    <div class="card-icon">🌿</div>
+    <div class="card-num">GÉOLOGIE • 04</div>
+    <div class="card-title">Biodiversité & Écosystèmes</div>
+    <div class="card-desc">Niveaux de biodiversité, réseaux trophiques, perturbations anthropiques, conservation.</div>
+    <div class="card-tags"><span class="tag">Fréquent BAC</span><span class="tag">Écologie</span></div>
+  </a>
+
+</div>
+
+<footer>Fait avec 🌿 pour ton BAC SVT · Bonne chance ! · Programme officiel Terminale</footer>
+
+</body>
+</html>

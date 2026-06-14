@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Immunologie — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-immunologie" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>🛡️ Immunologie</h1><p>Immunité innée et adaptative, lymphocytes, anticorps, vaccins et SIDA.</p>
+    <button class="check-btn" data-chapter="immunologie" onclick="toggleComplete(this,'immunologie')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('immunologie','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('immunologie','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="alert-box alert-tip"><span class="alert-icon">🧠</span><div><strong>Retenir :</strong> 2 lignes de défense. Innée = rapide et non spécifique (toujours là). Adaptative = lente et spécifique (s'adapte à chaque pathogène, garde une mémoire).</div></div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🏰 Les deux niveaux de défense</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Immune_response.png/640px-Immune_response.png" alt="Réponse immunitaire innée et adaptative : cellules et mécanismes impliqués" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Réponse immunitaire innée et adaptative : cellules et mécanismes impliqués</div></div>
+  <table class="data-table"><tr><th>Immunité</th><th>Délai</th><th>Spécificité</th><th>Cellules clés</th><th>Mémoire</th></tr><tr><td>Innée</td><td>Minutes à heures</td><td>Non spécifique</td><td>Macrophages, cellules dendritiques, NK</td><td>Non</td></tr><tr><td>Adaptative humorale</td><td>Jours</td><td>Spécifique à l'antigène</td><td>Lymphocytes B → plasmocytes</td><td>Oui</td></tr><tr><td>Adaptative cellulaire</td><td>Jours</td><td>Spécifique</td><td>Lymphocytes T cytotoxiques (LTc)</td><td>Oui</td></tr></table>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🔬 Réponse immunitaire adaptative</div>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-text"><strong>Présentation de l'antigène</strong> : les cellules dendritiques phagocytent le pathogène, digèrent et présentent ses fragments (antigènes) sur leur surface (CMH)</div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-text"><strong>Activation des LT</strong> : les lymphocytes T auxiliaires (LTh) reconnaissent l'antigène → sécrètent des interleukines → activation et prolifération clonale</div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-text"><strong>Réponse humorale</strong> : les LB activés → se différencient en <strong>plasmocytes</strong> qui sécrètent des <strong>anticorps</strong> (immunoglobulines)</div></div>
+    <div class="step-item"><div class="step-num">4</div><div class="step-text"><strong>Réponse cellulaire</strong> : les LTc détruisent directement les cellules infectées ou cancéreuses (lyse cellulaire)</div></div>
+    <div class="step-item"><div class="step-num">5</div><div class="step-text"><strong>Mémoire immunitaire</strong> : des lymphocytes B et T mémoire persistent → réponse beaucoup plus rapide et intense lors d'une 2ème rencontre</div></div>
+  </div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Antibody.svg/640px-Antibody.svg.png" alt="Structure d'un anticorps (immunoglobuline) : 2 chaînes lourdes + 2 chaînes légères, sites de fixation à l'antigène" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Structure d'un anticorps (immunoglobuline) : 2 chaînes lourdes + 2 chaînes légères, sites de fixation à l'antigène</div></div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">💉 Vaccination</div>
+  <div class="definition-box"><div class="def-title">Principe de la vaccination</div>Introduire un antigène atténué ou inactivé (ou ses fragments) → déclencher une réponse immunitaire adaptative sans maladie → créer des lymphocytes mémoire → protection lors d'une infection réelle.</div>
+  <div class="alert-box alert-warn"><span class="alert-icon">⚠️</span><div><strong>SIDA (VIH) :</strong> Le VIH infecte spécifiquement les <strong>lymphocytes T4 (LTh)</strong> qui portent le récepteur CD4. En les détruisant progressivement, le VIH anéantit la coordination de la réponse immunitaire → déficit immunitaire sévère (SIDA déclaré quand LT4 < 200/mm³).</div></div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Analyse de courbes d'anticorps</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Lors d'une primo-infection, les anticorps apparaissent au bout de 7 jours et atteignent un pic à J14. Lors d'une 2ème infection au même pathogène (2 ans après), les anticorps apparaissent dès J3 et atteignent un taux 10× plus élevé.<br/>1. Expliquer la différence entre primo et seconda-infection.<br/>2. Quel principe biologique exploite la vaccination ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Lors de la primo-infection, les lymphocytes B naïfs doivent être activés et se multiplier → délai long (7 j). Des <strong>lymphocytes B mémoire</strong> sont créés. Lors de la 2ème infection, ces cellules mémoire à longue durée de vie réagissent immédiatement → réponse plus rapide (3 j), plus intense (×10) et plus durable.<br/><br/>2. La vaccination exploite la <strong>mémoire immunitaire</strong> : on injecte un antigène inoffensif pour créer des cellules mémoire <em>avant</em> la rencontre avec le pathogène réel. Ainsi, en cas d'infection, la réponse est immédiate et efficace. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

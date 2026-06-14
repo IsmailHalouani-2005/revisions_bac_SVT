@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contraction Musculaire — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Changer le thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="readProgress"></div></div>
+<div id="ch-contraction" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour à l'accueil</button>
+    <h1>💪 Contraction Musculaire</h1>
+    <p>Du muscle à la molécule : sarcomère, actine/myosine et modèle du glissement.</p>
+    <div style="display:flex;gap:.6rem;margin-top:.4rem;flex-wrap:wrap;">
+      <button class="check-btn" data-chapter="contraction" onclick="toggleComplete(this,'contraction')">☐ Marquer comme appris</button>
+    </div>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('contraction','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('contraction','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <!-- COURS -->
+  <div class="tab-panel active bio" data-panel="cours">
+    <div class="cours-layout">
+
+      <div class="alert-box alert-tip">
+        <span class="alert-icon">🧠</span>
+        <div><strong>L'image mentale :</strong> Un muscle c'est comme une armée de milliers de petits crochets (myosine) qui s'agrippent à des câbles (actine) et tirent. Chaque "tir" consomme une molécule d'ATP. Plus il y a de crochets qui tirent ensemble, plus la force est grande.</div>
+      </div>
+
+      <div class="cours-section">
+        <div class="cours-section-title" style="color:var(--bio)">🏗️ Organisation du muscle — du macro au micro</div>
+        <div class="img-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Skeletal_muscle_-_French.svg/800px-Skeletal_muscle_-_French.svg.png" alt="Organisation du muscle squelettique" loading="lazy" decoding="async" fetchpriority="low"/>
+          <div class="img-caption">Organisation hiérarchique du muscle squelettique : muscle → faisceaux → fibres → myofibrilles → sarcomères</div>
+        </div>
+        <div class="step-list">
+          <div class="step-item"><div class="step-num">1</div><div class="step-text"><strong>Muscle</strong> → constitué de <strong>faisceaux</strong> musculaires maintenus par du tissu conjonctif</div></div>
+          <div class="step-item"><div class="step-num">2</div><div class="step-text"><strong>Faisceau</strong> → constitué de <strong>fibres musculaires</strong> (= cellules musculaires, très longues, multinucléées)</div></div>
+          <div class="step-item"><div class="step-num">3</div><div class="step-text"><strong>Fibre musculaire</strong> → contient des <strong>myofibrilles</strong> accolées en longueur</div></div>
+          <div class="step-item"><div class="step-num">4</div><div class="step-text"><strong>Myofibrille</strong> → constituée de la répétition de milliers de <strong>sarcomères</strong> (unité fonctionnelle)</div></div>
+        </div>
+      </div>
+
+      <div class="cours-section">
+        <div class="cours-section-title" style="color:var(--bio)">🔬 Le sarcomère — unité structurale et fonctionnelle</div>
+        <div class="definition-box">
+          <div class="def-title">Sarcomère</div>
+          Unité répétitive de la myofibrille, délimitée par 2 stries Z. Il contient deux types de filaments protéiques : les <strong>filaments épais de myosine</strong> (au centre) et les <strong>filaments fins d'actine</strong> (attachés aux stries Z).
+        </div>
+        <div class="img-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sarcomere.svg/800px-Sarcomere.svg.png" alt="Structure du sarcomère" loading="lazy" decoding="async" fetchpriority="low"/>
+          <div class="img-caption">Structure d'un sarcomère : stries Z, filaments d'actine (fins) et filaments de myosine (épais)</div>
+        </div>
+        <table class="data-table">
+          <tr><th>Structure</th><th>Nature</th><th>Localisation</th></tr>
+          <tr><td>Filaments épais</td><td>Myosine</td><td>Centre du sarcomère (bande A)</td></tr>
+          <tr><td>Filaments fins</td><td>Actine</td><td>Attachés aux stries Z (bande I + bande A)</td></tr>
+          <tr><td>Stries Z</td><td>Protéines structurales</td><td>Limites du sarcomère</td></tr>
+          <tr><td>Zone H</td><td>— (vide)</td><td>Centre, sans actine</td></tr>
+        </table>
+      </div>
+
+      <div class="cours-section">
+        <div class="cours-section-title" style="color:var(--bio)">⚙️ Modèle du glissement des filaments</div>
+        <div class="key-point">
+          <span class="key-icon">🔑</span>
+          <div class="key-text">La contraction musculaire n'est PAS due à un raccourcissement des filaments, mais à leur <strong>glissement les uns sur les autres</strong> : les filaments d'actine glissent entre les filaments de myosine, ce qui rapproche les stries Z et raccourcit le sarcomère.</div>
+        </div>
+        <div class="step-list">
+          <div class="step-item"><div class="step-num">1</div><div class="step-text">Un signal nerveux arrive → libération de <strong>Ca²⁺</strong> depuis le réticulum sarcoplasmique</div></div>
+          <div class="step-item"><div class="step-num">2</div><div class="step-text">Les têtes de myosine se fixent sur l'actine → formation des <strong>ponts actino-myosine</strong></div></div>
+          <div class="step-item"><div class="step-num">3</div><div class="step-text">Hydrolyse d'une molécule d'<strong>ATP → ADP + Pi</strong> : les têtes pivotent et tirent l'actine vers le centre</div></div>
+          <div class="step-item"><div class="step-num">4</div><div class="step-text">Une nouvelle molécule d'ATP se fixe → les ponts se détachent → nouveau cycle</div></div>
+        </div>
+        <div class="formula-box bio">
+          <span class="formula-label">Bilan énergétique</span>
+          <div class="formula-content">ATP → ADP + Pi + énergie mécanique</div>
+        </div>
+        <div class="alert-box alert-warn">
+          <span class="alert-icon">⚠️</span>
+          <div><strong>Raideur cadavérique :</strong> Après la mort, il n'y a plus d'ATP → les ponts actino-myosine ne peuvent plus se détacher → les muscles restent contractés (rigor mortis). Preuve que l'ATP est nécessaire au DÉTACHEMENT.</div>
+        </div>
+      </div>
+
+      <div class="cours-section">
+        <div class="cours-section-title" style="color:var(--bio)">🦴 La mécanique musculo-squelettique</div>
+        <div class="img-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Blausen_0089_BicepsvssTriceps.png/640px-Blausen_0089_BicepsvssTriceps.png" alt="Muscles antagonistes biceps triceps" loading="lazy" decoding="async" fetchpriority="low"/>
+          <div class="img-caption">Muscles antagonistes : biceps (fléchisseur) et triceps (extenseur) du bras</div>
+        </div>
+        <div class="key-point">
+          <span class="key-icon">↔️</span>
+          <div class="key-text"><strong>Muscles antagonistes :</strong> lors d'une flexion, le biceps se contracte (raccourcissement) pendant que le triceps se relâche (allongement). Ils travaillent en opposition.</div>
+        </div>
+        <div class="key-point">
+          <span class="key-icon">🔗</span>
+          <div class="key-text">Les muscles sont reliés aux os par des <strong>tendons</strong>. Les os sont reliés entre eux par des <strong>ligaments</strong>.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- EXERCICES -->
+  <div class="tab-panel bio" data-panel="exercices">
+    <div class="content-layout">
+
+      <div class="info-card">
+        <div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+        <div class="info-card-body">
+
+          <div class="exercise">
+            <div class="exercise-header">
+              <div class="exercise-num">1</div>
+              <div class="exercise-title">Structure et contraction du sarcomère</div>
+              <span class="exercise-diff diff-easy">Facile</span>
+            </div>
+            <div class="exercise-body">
+              <div class="exercise-question">
+                Un sarcomère au repos a une longueur de 2,5 μm. Lors d'une contraction maximale, la zone H disparaît et les stries Z se rapprochent jusqu'à 1,5 μm.<br/>
+                1. Expliquer pourquoi les filaments de myosine ne changent pas de longueur lors de la contraction.<br/>
+                2. Quel rôle joue l'ATP dans ce processus ?<br/>
+                3. Pourquoi la zone H disparaît-elle lors d'une contraction maximale ?
+              </div>
+              <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+              <div class="solution-box">
+                <strong>1. Les filaments ne raccourcissent pas</strong><br/>
+                C'est le modèle du glissement des filaments : les filaments d'actine glissent entre les filaments de myosine grâce aux cycles des ponts actino-myosine. La longueur des filaments reste constante, seule leur position relative change → le sarcomère se raccourcit.<br/><br/>
+                <strong>2. Rôle de l'ATP</strong><br/>
+                L'ATP est hydrolysée par la tête de myosine (ATPase) → l'énergie libérée permet le pivotement de la tête de myosine (force de traction sur l'actine). Une nouvelle ATP permet aussi le détachement du pont actino-myosine.<br/><br/>
+                <strong>3. Disparition de la zone H</strong><br/>
+                La zone H correspond à la partie centrale du sarcomère où il n'y a que de la myosine (sans actine). Lors d'une contraction maximale, les filaments d'actine glissent jusqu'au centre et se rejoignent → la zone H disparaît car tout l'espace est occupé par l'actine. ✅
+              </div>
+            </div>
+          </div>
+
+          <div class="exercise">
+            <div class="exercise-header">
+              <div class="exercise-num">2</div>
+              <div class="exercise-title">Analyse d'une expérience — ATP et contraction</div>
+              <span class="exercise-diff diff-medium">Moyen</span>
+            </div>
+            <div class="exercise-body">
+              <div class="exercise-question">
+                On réalise une expérience avec des myofibrilles isolées :<br/>
+                • Expérience 1 : myofibrilles + solution sans ATP → aucune contraction observée.<br/>
+                • Expérience 2 : myofibrilles + ATP → contraction observée.<br/>
+                • Expérience 3 : myofibrilles + ATP + EGTA (chélateur de Ca²⁺) → pas de contraction.<br/>
+                1. Quelle est la conclusion de l'expérience 2 ?<br/>
+                2. Que montre l'expérience 3 sur le rôle du calcium ?<br/>
+                3. Quel est le principe de la démarche scientifique utilisée ici ?
+              </div>
+              <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+              <div class="solution-box">
+                <strong>1. Exp. 2 :</strong> L'ATP est nécessaire et suffisant pour déclencher la contraction des myofibrilles in vitro. L'énergie de l'ATP permet le fonctionnement des ponts actino-myosine.<br/><br/>
+                <strong>2. Exp. 3 :</strong> En absence de Ca²⁺ (chélaté par l'EGTA), pas de contraction même en présence d'ATP → le calcium est indispensable à la contraction. Il permet la fixation de la myosine sur l'actine (levée de l'inhibition par la tropomyosine).<br/><br/>
+                <strong>3. Démarche :</strong> C'est une <strong>démarche expérimentale hypothético-déductive</strong> avec des expériences témoin (exp. 1 et 3 = variables contrôlées) et une expérience test (exp. 2). On fait varier un facteur à la fois. ✅
+              </div>
+            </div>
+          </div>
+
+          <div class="exercise">
+            <div class="exercise-header">
+              <div class="exercise-num">3</div>
+              <div class="exercise-title">Sujet BAC — Dystrophie musculaire de Duchenne</div>
+              <span class="exercise-diff diff-hard">Difficile</span>
+            </div>
+            <div class="exercise-body">
+              <div class="exercise-question">
+                La dystrophine est une protéine du cytosquelette qui relie les myofibrilles à la membrane de la fibre musculaire. La maladie de Duchenne est due à une mutation du gène DMD provoquant l'absence de dystrophine.<br/>
+                1. Où se trouve le gène DMD sachant que seuls les garçons sont très sévèrement touchés ?<br/>
+                2. Pourquoi l'absence de dystrophine cause-t-elle une dégénérescence musculaire progressive ?<br/>
+                3. Proposer une stratégie thérapeutique basée sur la génomique.
+              </div>
+              <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+              <div class="solution-box">
+                <strong>1. Localisation du gène :</strong> La transmission uniquement aux garçons (et mères conductrices saines) indique une transmission <strong>récessive liée au chromosome X</strong>. Les garçons (XY) n'ont qu'un allèle → la maladie s'exprime. Les filles (XX) ont un allèle sain compensant.<br/><br/>
+                <strong>2. Mécanisme :</strong> Sans dystrophine, les myofibrilles ne sont pas maintenues à la membrane → lors des contractions répétées, des micro-déchirures de la membrane (sarcolème) se produisent → entrée de calcium non contrôlée → mort des cellules musculaires (nécrose) → remplacement par du tissu fibreux et adipeux.<br/><br/>
+                <strong>3. Stratégie :</strong> La thérapie génique : introduire une copie fonctionnelle du gène DMD dans les cellules musculaires via un vecteur viral (AAV). Ou le saut d'exon : utiliser des oligonucléotides antisens pour "sauter" l'exon muté et produire une dystrophine tronquée mais fonctionnelle. ✅
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){{
+  var id = window.location.pathname.split('/').pop().replace('.html','');
+  var pill = document.querySelector('.nav-pill[data-id="'+id+'"]');
+  if(pill){{
+    var isGeo = document.querySelector('.geo-hero') !== null;
+    pill.classList.add(isGeo ? 'active-geo' : 'active-bio');
+    pill.scrollIntoView({{inline:'center',behavior:'instant'}});
+  }}
+}})();
+</script>
+</body></html>

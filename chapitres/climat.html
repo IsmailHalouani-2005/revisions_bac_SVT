@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Climat & Effet de Serre — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-climat" class="geo-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>🌡️ Climat & Effet de Serre</h1><p>Bilan radiatif, gaz à effet de serre, cycle du carbone et réchauffement climatique.</p>
+    <button class="check-btn" data-chapter="climat" onclick="toggleComplete(this,'climat')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('climat','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('climat','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active geo" data-panel="cours"><div class="cours-layout">
+<div class="alert-box alert-info"><span class="alert-icon">ℹ️</span><div><strong>Rappel fondamental :</strong> L'effet de serre naturel est indispensable à la vie (T° moyenne = +15°C sans lui ce serait −18°C). C'est le <em>renforcement anthropique</em> de l'effet de serre qui pose problème.</div></div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--geo)">☀️ Le bilan radiatif de la Terre</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Greenhouse_Effect.svg/800px-Greenhouse_Effect.svg.png" alt="Effet de serre : rayonnement solaire absorbé et réémission infrarouge piégée par les gaz à effet de serre" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Effet de serre : rayonnement solaire absorbé et réémission infrarouge piégée par les gaz à effet de serre</div></div>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-text">La Terre reçoit ~342 W/m² de rayonnement solaire (visible et UV)</div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-text">~30% est réfléchi par l'atmosphère, nuages et surfaces claires (albédo)</div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-text">~70% est absorbé par la surface terrestre → réémis en rayonnement infrarouge (chaleur)</div></div>
+    <div class="step-item"><div class="step-num">4</div><div class="step-text">Les gaz à effet de serre absorbent ce rayonnement IR et le réémettent → réchauffement de la basse atmosphère</div></div>
+  </div>
+  <table class="data-table"><tr><th>Gaz à effet de serre</th><th>Contribution</th><th>Sources principales</th></tr><tr><td>Vapeur d'eau (H₂O)</td><td>~50%</td><td>Évaporation des océans (naturel)</td></tr><tr><td>CO₂</td><td>~20%</td><td>Combustion fossiles, déforestation, respiration</td></tr><tr><td>CH₄ (méthane)</td><td>~6%</td><td>Élevage, rizières, décharges, permafrost</td></tr><tr><td>N₂O</td><td>~5%</td><td>Agriculture, engrais azotés</td></tr><tr><td>Ozone (O₃)</td><td>~8%</td><td>Pollution photochimique</td></tr></table>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--geo)">🔄 Le cycle du carbone</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Carbon_cycle-cute_diagram.svg/800px-Carbon_cycle-cute_diagram.svg.png" alt="Cycle du carbone : échanges entre atmosphère, océans, végétation et lithosphère" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Cycle du carbone : échanges entre atmosphère, océans, végétation et lithosphère</div></div>
+  <div class="definition-box"><div class="def-title">Déséquilibre anthropique</div>Depuis la révolution industrielle, les activités humaines (combustion fossiles, déforestation) émettent du CO₂ qui s'accumule dans l'atmosphère (car les puits naturels sont saturés) → renforcement de l'effet de serre → réchauffement climatique.</div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--geo)">🧊 Le δ¹⁸O comme traceur climatique</div>
+  <div class="alert-box alert-info"><span class="alert-icon">ℹ️</span><div>Les foraminifères (micro-organismes marins) incorporent l'oxygène de l'eau de mer dans leur coquille. Le rapport ¹⁸O/¹⁶O dans leurs coquilles fossilisées permet de reconstituer les températures passées : δ¹⁸O élevé = période froide (glaciaire), δ¹⁸O faible = période chaude (interglaciaire).</div></div>
+  <table class="data-table"><tr><th>δ¹⁸O eau de mer</th><th>Interprétation</th><th>Raison</th></tr><tr><td>Élevé (> valeur actuelle)</td><td>Période glaciaire</td><td>¹⁶O (léger) évaporé et stocké dans les glaces → ¹⁸O concentré dans les océans</td></tr><tr><td>Bas (< valeur actuelle)</td><td>Période interglaciaire / chaude</td><td>Les glaces fondent → ¹⁶O retourne dans les océans → ¹⁸O dilué</td></tr></table>
+</div></div></div>
+  <div class="tab-panel geo" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Analyse de données climatiques</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Les carottes de glace de l'Antarctique montrent que le CO₂ atmosphérique varie entre 180 ppm (glaciaires) et 280 ppm (interglaciaires) sur les 800 000 dernières années. Depuis 1850, il a atteint 420 ppm.<br/>1. Comparer les valeurs actuelles de CO₂ aux valeurs naturelles passées.<br/>2. À quelle vitesse le CO₂ augmente-t-il depuis 1850 comparé aux variations naturelles ?<br/>3. Quelles conséquences prévoir sur le climat ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. La valeur actuelle (420 ppm) est <strong>50% supérieure</strong> au maximum naturel interglaciaire (280 ppm) et 133% supérieure au minimum glaciaire (180 ppm). Elle est sans précédent sur 800 000 ans.<br/><br/>2. Naturellement, les variations entre 180 et 280 ppm se font sur des <strong>milliers d'années</strong> (cycles de Milankovitch). Depuis 1850, +140 ppm en <strong>170 ans</strong> → vitesse 100 à 1000 fois plus rapide. Cette augmentation est attribuée aux activités humaines.<br/><br/>3. Renforcement de l'effet de serre → élévation de la température moyenne mondiale → fonte des glaces → montée du niveau des mers → modification des régimes de précipitations → perturbation des écosystèmes → acidification des océans. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

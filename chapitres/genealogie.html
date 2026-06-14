@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Génétique & Généalogie — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-genealogie" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>👪 Génétique & Généalogie</h1><p>Arbres généalogiques, modes de transmission, dominance/récessivité, maladies héréditaires.</p>
+    <button class="check-btn" data-chapter="genealogie" onclick="toggleComplete(this,'genealogie')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('genealogie','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('genealogie','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="alert-box alert-tip"><span class="alert-icon">🧠</span><div><strong>Méthode :</strong> Pour déterminer le mode de transmission, chercher d'abord si la maladie est dominante ou récessive, puis si elle est autosomale ou liée au sexe.</div></div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🔍 Les modes de transmission</div>
+  <table class="data-table"><tr><th>Mode</th><th>Caractéristiques</th><th>Exemples</th></tr><tr><td>Autosomique dominant</td><td>Touche H et F également, un parent affecté suffit</td><td>Chorée de Huntington, polydactylie</td></tr><tr><td>Autosomique récessif</td><td>Touche H et F, les 2 parents peuvent être sains (conducteurs)</td><td>Mucoviscidose, phénylcétonurie</td></tr><tr><td>Récessif lié à X</td><td>Touche surtout les garçons, transmis par mères conductrices</td><td>Hémophilie, daltonisme, DMD</td></tr><tr><td>Dominant lié à X</td><td>Touche H et F, père affecté → toutes les filles affectées</td><td>Syndrome de Rett (rare)</td></tr></table>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🌳 Analyser un arbre généalogique</div>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-text"><strong>Dominant ou récessif ?</strong> Si deux parents sains ont un enfant malade → récessif. Si la maladie saute des générations → récessif.</div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-text"><strong>Autosomique ou lié à X ?</strong> Si que des garçons touchés ou si le père transmet à toutes ses filles → lié à X. Si autant de garçons que de filles → autosomique.</div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-text"><strong>Déterminer les génotypes</strong> possible pour chaque individu à partir du mode de transmission identifié.</div></div>
+    <div class="step-item"><div class="step-num">4</div><div class="step-text"><strong>Calculer les probabilités</strong> pour les descendants en utilisant l'échiquier de croisement (carré de Punnett).</div></div>
+  </div>
+  <div class="formula-box bio"><span class="formula-label">Probabilité</span><div class="formula-content">P(enfant malade) = nb gamètes portant allèle malade / nb total de combinaisons</div></div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Analyse d'arbre généalogique — mucoviscidose</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Un couple sain a 3 enfants : une fille saine, un garçon malade (mucoviscidose), une fille saine.<br/>1. Quel est le mode de transmission ? Justifier.<br/>2. Donner le génotype des parents (allèle sain = A, allèle malade = a).<br/>3. Quelle est la probabilité que le prochain enfant soit malade ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. <strong>Autosomique récessif</strong> : deux parents sains ont un enfant malade → les parents sont hétérozygotes (porteurs sains). La maladie touche un garçon et non toutes les filles → pas lié à X.<br/><br/>2. <strong>Génotype des parents :</strong> Père = Aa, Mère = Aa (tous deux porteurs de l'allèle récessif a)<br/><br/>3. Carré de Punnett (Aa × Aa) :<br/>AA (1/4) + Aa (2/4) + aa (1/4)<br/>→ Probabilité = <strong>1/4 = 25%</strong> d'avoir un enfant malade (aa) ✅</div>
+  </div></div><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">2</div>
+  <div class="exercise-title">Hémophilie — lié à X</div><span class="exercise-diff diff-hard">Difficile</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Dans une famille, le grand-père maternel est hémophile (X<sup>h</sup>Y). La mère est saine. Un fils est hémophile.<br/>1. Donner le génotype de la mère.<br/>2. Expliquer pourquoi le fils hémophile a obligatoirement reçu l'allèle de sa mère et non de son père.</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. Le grand-père maternel est hémophile (X<sup>h</sup>Y) → il a transmis X<sup>h</sup> à sa fille (la mère). La mère est saine mais porte X<sup>h</sup> → elle est <strong>conductrice : X<sup>H</sup>X<sup>h</sup></strong>.<br/><br/>2. Le fils hémophile est X<sup>h</sup>Y. Il a reçu Y de son père et X<sup>h</sup> de sa mère. Comme le père donne obligatoirement Y à ses fils (et non X), l'allèle X<sup>h</sup> ne peut venir que de la mère. La mère est conductrice et a transmis l'X<sup>h</sup> au fils. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>

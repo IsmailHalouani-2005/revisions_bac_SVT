@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Réflexe Myotatique & Communication Nerveuse — BAC SVT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=optional"/>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+<style>.chapter-page{display:block!important}.progress-bar-wrap{display:block!important}@font-face{font-display:swap}</style>
+<nav class="navbar">
+  <a class="nav-logo" href="../index.html"><span>🧬</span> BAC SVT</a>
+  <div class="nav-links">
+    <a class="nav-pill" data-id="contraction" href="contraction.html">💪 Contraction musc.</a>
+    <a class="nav-pill" data-id="reflexe" href="reflexe.html">⚡ Réflexe myot.</a>
+    <a class="nav-pill" data-id="neurones" href="neurones.html">🧠 Neurones</a>
+    <a class="nav-pill" data-id="immunologie" href="immunologie.html">🛡️ Immunologie</a>
+    <a class="nav-pill" data-id="plasticite" href="plasticite.html">🔄 Plasticité</a>
+    <a class="nav-pill" data-id="mitose" href="mitose.html">🔬 Mitose</a>
+    <a class="nav-pill" data-id="meiose" href="meiose.html">🧬 Méiose</a>
+    <a class="nav-pill" data-id="expression" href="expression.html">🔤 Expression gènes</a>
+    <a class="nav-pill" data-id="mutations" href="mutations.html">⚠️ Mutations</a>
+    <a class="nav-pill" data-id="evolution" href="evolution.html">🦎 Évolution</a>
+    <a class="nav-pill" data-id="genealogie" href="genealogie.html">👪 Généalogie</a>
+    <a class="nav-pill" data-id="chronologie" href="chronologie.html">⏳ Chronologie</a>
+    <a class="nav-pill" data-id="tectonique" href="tectonique.html">🌍 Tectonique</a>
+    <a class="nav-pill" data-id="climat" href="climat.html">🌡️ Climat</a>
+    <a class="nav-pill" data-id="biodiversite" href="biodiversite.html">🌿 Biodiversité</a>
+  </div>
+  <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Thème">🌙</button>
+</nav>
+<div class="progress-bar-wrap"><div class="progress-bar-fill"></div></div>
+<div id="ch-reflexe" class="bio-hero">
+  <div class="chapter-hero">
+    <button class="back-btn" onclick="window.location.href='../index.html'">← Retour</button>
+    <h1>⚡ Réflexe Myotatique & Communication Nerveuse</h1><p>Arc réflexe, potentiel d'action, codage du message nerveux, transmission synaptique.</p>
+    <button class="check-btn" data-chapter="reflexe" onclick="toggleComplete(this,'reflexe')">☐ Marquer comme appris</button>
+  </div>
+  <div class="chapter-tabs">
+    <button class="tab-btn active" data-tab="cours" onclick="switchTab('reflexe','cours')">📖 Cours complet</button>
+    <button class="tab-btn" data-tab="exercices" onclick="switchTab('reflexe','exercices')">✏️ Exercices BAC</button>
+  </div>
+  <div class="tab-panel active bio" data-panel="cours"><div class="cours-layout">
+<div class="alert-box alert-tip"><span class="alert-icon">🧠</span><div><strong>L'image mentale :</strong> Le réflexe c'est un circuit automatique : stimulus → récepteur → moelle épinière (intégration) → muscle (effecteur). Pas besoin du cerveau ! Le message nerveux est un signal électrique codé en fréquence de potentiels d'action.</div></div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">⚡ Le réflexe myotatique</div>
+  <div class="definition-box"><div class="def-title">Réflexe myotatique</div>Réflexe d'étirement : quand un muscle est étiré (par un choc sur le tendon), il se contracte automatiquement pour revenir à sa longueur normale. Exemple : le réflexe rotulien.</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Patellar-tendon-reflex.png/640px-Patellar-tendon-reflex.png" alt="Arc réflexe myotatique : récepteur → nerf sensitif → moelle épinière → nerf moteur → muscle" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Arc réflexe myotatique : récepteur → nerf sensitif → moelle épinière → nerf moteur → muscle</div></div>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-text"><strong>Stimulus</strong> : étirement du muscle → activation des <strong>fuseaux neuromusculaires</strong> (propriocepteurs)</div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-text"><strong>Message afférent</strong> : message nerveux sensitif → moelle épinière via le <strong>neurone sensitif</strong></div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-text"><strong>Intégration</strong> : synapse directe (monosynaptique) dans la moelle épinière avec le <strong>neurone moteur</strong></div></div>
+    <div class="step-item"><div class="step-num">4</div><div class="step-text"><strong>Message efférent</strong> : message moteur → muscle fléchisseur (contraction) + inhibition du muscle antagoniste</div></div>
+  </div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">📊 Le message nerveux — potentiel d'action</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Action_potential.svg/640px-Action_potential.svg.png" alt="Potentiel d'action : dépolarisation (-70 mV → +40 mV) puis repolarisation" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Potentiel d'action : dépolarisation (-70 mV → +40 mV) puis repolarisation</div></div>
+  <table class="data-table"><tr><th>Phase</th><th>Phénomène</th><th>Perméabilité</th></tr><tr><td>Repos</td><td>−70 mV (potentiel de repos)</td><td>K⁺ sort légèrement</td></tr><tr><td>Dépolarisation</td><td>Entrée massive de Na⁺</td><td>Canaux Na⁺ ouverts</td></tr><tr><td>Repolarisation</td><td>Sortie de K⁺</td><td>Canaux K⁺ ouverts, Na⁺ ferment</td></tr><tr><td>Hyperpolarisation</td><td>Retour au potentiel de repos</td><td>Pompe Na⁺/K⁺</td></tr></table>
+  <div class="alert-box alert-warn"><span class="alert-icon">⚠️</span><div><strong>Codage en fréquence :</strong> Un PA a toujours la même amplitude (loi du tout ou rien). C'est la <strong>fréquence des PA</strong> (nombre par seconde) qui code l'intensité du stimulus. Plus le stimulus est fort, plus la fréquence est élevée.</div></div>
+</div>
+
+<div class="cours-section">
+  <div class="cours-section-title" style="color:var(--bio)">🔗 La synapse</div>
+  <div class="img-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Blausen_0843_Synapse.png/640px-Blausen_0843_Synapse.png" alt="Structure d'une synapse chimique : neurone pré-synaptique, fente synaptique, neurone post-synaptique" loading="lazy" decoding="async" fetchpriority="low"/><div class="img-caption">Structure d'une synapse chimique : neurone pré-synaptique, fente synaptique, neurone post-synaptique</div></div>
+  <div class="step-list">
+    <div class="step-item"><div class="step-num">1</div><div class="step-text">Le PA arrive à la terminaison axonale → ouverture des canaux Ca²⁺</div></div>
+    <div class="step-item"><div class="step-num">2</div><div class="step-text">Entrée de Ca²⁺ → exocytose des <strong>vésicules synaptiques</strong> → libération des <strong>neurotransmetteurs</strong> dans la fente</div></div>
+    <div class="step-item"><div class="step-num">3</div><div class="step-text">Les neurotransmetteurs se fixent sur les <strong>récepteurs post-synaptiques</strong> → nouveau signal électrique (ou chimique)</div></div>
+  </div>
+</div></div></div>
+  <div class="tab-panel bio" data-panel="exercices"><div class="content-layout"><div class="info-card"><div class="info-card-header" style="color:var(--yellow)">✏️ Exercices type BAC</div>
+  <div class="info-card-body"><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">1</div>
+  <div class="exercise-title">Analyse d'un enregistrement électrophysiologique</div><span class="exercise-diff diff-easy">Facile</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Un enregistrement montre des PA de −70 mV à +35 mV. Pour un stimulus faible : 10 PA/s. Pour un stimulus fort : 80 PA/s.<br/>1. Comment est codée l'intensité du stimulus ?<br/>2. Que se passerait-il si on administrait un bloqueur des canaux Na⁺ ?</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. L'intensité est codée par la <strong>fréquence des PA</strong> : 10 PA/s (faible) vs 80 PA/s (fort). L'amplitude reste toujours la même (~105 mV). C'est la loi du tout ou rien.<br/><br/>2. Un bloqueur des canaux Na⁺ (comme la tétrodotoxine, TTX) empêche la dépolarisation → plus de PA générés → transmission nerveuse bloquée → anesthésie locale ou paralysie. ✅</div>
+  </div></div><div class="exercise">
+  <div class="exercise-header"><div class="exercise-num">2</div>
+  <div class="exercise-title">Le réflexe rotulien — schéma fonctionnel</div><span class="exercise-diff diff-medium">Moyen</span></div>
+  <div class="exercise-body">
+    <div class="exercise-question">Lors d'un choc sur le tendon rotulien, on observe :<br/>• Contraction du quadriceps (muscle extenseur de la jambe)<br/>• Relâchement simultané des ischio-jambiers (muscle fléchisseur)<br/>1. Nommer les structures intervenant dans cet arc réflexe.<br/>2. Expliquer le relâchement simultané des ischio-jambiers.</div>
+    <button class="solution-toggle" onclick="toggleSolution(this)">💡 Voir la correction</button>
+    <div class="solution-box">1. <strong>Structures :</strong> fuseaux neuromusculaires du quadriceps (récepteurs) → nerf sensitif → corne dorsale de la moelle épinière → synapse avec neurone moteur → nerf moteur → quadriceps (effecteur).<br/><br/>2. La moelle épinière envoie simultanément un signal <strong>inhibiteur</strong> via un interneurone inhibiteur sur le motoneurone des ischio-jambiers. Ce phénomène s'appelle <strong>inhibition réciproque</strong> et est nécessaire pour coordonner les muscles antagonistes. ✅</div>
+  </div></div></div></div></div></div>
+</div><script>
+(function(){{var id=window.location.pathname.split('/').pop().replace('.html','');var pill=document.querySelector('.nav-pill[data-id="'+id+'"]');if(pill){{var isGeo=document.querySelector('.geo-hero')!==null;pill.classList.add(isGeo?'active-geo':'active-bio');pill.scrollIntoView({{inline:'center',behavior:'instant'}});}}}})();
+</script></body></html>
